@@ -6,8 +6,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "bookbub",
-      "database_id": "feb97bfb-8730-4a90-b06f-f1c50a814f0a"
+      "database_name": "apphub",
+      "database_id": "3ed73fc6-0605-4ab3-b499-3301629ce80c"
     }
   ]
 }
